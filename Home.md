@@ -4,7 +4,7 @@ Welcome to the serverlessStudy wiki!
 
 - [x] Build a lambda function in AWS
 - [x] Add dynamoDB to the last point 
-- [ ] Add API Gateway to the last point
+- [x] Add API Gateway to the last point
 - [ ] Add CloudFront to the previous solution
 
 - [ ] Define and identify the use case and test for mesure the results
