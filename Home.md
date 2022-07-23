@@ -7,7 +7,6 @@ Welcome to the serverlessStudy wiki!
 - [x] Add API Gateway to the last point
 - [x] Add CloudFront to the previous solution
 
-- [ ] Define and identify the use case and test for mesure the results
-- [ ] Monitor the performance of the AWS lambda function
+- [ ] Define and identify the approach and the scope of the study
 
-- [ ] Replicate the process with Microsoft Azure and Google Cloud Platform
+
