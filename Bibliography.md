@@ -10,3 +10,5 @@
 * [The Comparison of Microservice and Monolithic Architecture](https://sci-hub.hkvisa.net/10.1109/MEMSTECH49584.2020.9109514)
 * [Microservices vs Serverless: A Performance Comparison on a Cloud-native Web Application](https://www.scitepress.org/Papers/2020/97927/97927.pdf)
 * [Lessons learned from migrating complex stateful applications onto serverless platforms](https://dl.acm.org/doi/abs/10.1145/3476886.3477510#sec-ref)
+* [An Investigation of the Impact of Language Runtime on the Performance and Cost of Serverless Functions](https://sci-hub.se/10.1109/UCC-Companion.2018.00050)
+* [AWS Lambda Language Performance](https://gupea.ub.gu.se/bitstream/handle/2077/62454/gupea_2077_62454_1.pdf?sequence=1&isAllowed=y)
