@@ -12,3 +12,4 @@
 * [Lessons learned from migrating complex stateful applications onto serverless platforms](https://dl.acm.org/doi/abs/10.1145/3476886.3477510#sec-ref)
 * [An Investigation of the Impact of Language Runtime on the Performance and Cost of Serverless Functions](https://sci-hub.se/10.1109/UCC-Companion.2018.00050)
 * [AWS Lambda Language Performance](https://gupea.ub.gu.se/bitstream/handle/2077/62454/gupea_2077_62454_1.pdf?sequence=1&isAllowed=y)
+* [Facing the Unplanned Migration of Serverless Applications](https://sci-hub.ru/https://dl.acm.org/doi/10.1145/3344341.3368813)
