@@ -6,11 +6,13 @@ Welcome to the serverlessStudy wiki!
 - [x] Decide whether use an opensource application or create our one -> Use an opensource application
 - [x] Select the open source application to go
 - [x] Decide the roadmap, incremental and step-by-step, increasing value in each increment
-- [x] Deploy it in a non serverless solution (amazon EKS) and in AWS fargate
-- [x] Compare the pricing and the performance and get the firsts results
 - [x] Prepare an index finally closing the scope of the study
-- [ ] Migrate the sample app to an AWS lambda architecture
-  
+- [x] Deploy it in a non serverless solution (amazon EKS), in AWS fargate and AWS lambda (doing the migration)
+- [x] Compare the pricing and the performance and get the firsts results
+- [x] Add the persistence layer and deploy it on non serverless solution (EKS)
+- [ ] Deploy it on ECS with the persistence layer
+- [ ] Deploy it on AWS lambda with the persistence layer
+- [ ] Compare the pricing and the performance of these new version
 
 # Ideas to explore in the future
 
