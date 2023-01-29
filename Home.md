@@ -10,9 +10,12 @@ Welcome to the serverlessStudy wiki!
 - [x] Deploy it in a non serverless solution (amazon EKS), in AWS fargate and AWS lambda (doing the migration)
 - [x] Compare the pricing and the performance and get the firsts results
 - [x] Add the persistence layer and deploy it on non serverless solution (EKS)
-- [ ] Deploy it on ECS with the persistence layer
-- [ ] Deploy it on AWS lambda with the persistence layer
-- [ ] Compare the pricing and the performance of these new version
+- [X] Deploy it on ECS with the persistence layer
+- [X] Deploy it on AWS lambda with the persistence layer
+- [X] Compare the pricing and the performance of these new version
+- [ ] Analyze new ways to add complexity to the microservices architecture
+- [ ] Modify the kubernetes version with those measures
+- [ ] Repeat the process of testing and migrations
 
 # Ideas to explore in the future
 
