@@ -14,3 +14,5 @@
 * [AWS Lambda Language Performance](https://gupea.ub.gu.se/bitstream/handle/2077/62454/gupea_2077_62454_1.pdf?sequence=1&isAllowed=y)
 * [Facing the Unplanned Migration of Serverless Applications](https://sci-hub.ru/https://dl.acm.org/doi/10.1145/3344341.3368813)
 * [Improving application migration to serverless computing platforms](https://sci-hub.hkvisa.net/10.1109/UCC-Companion.2018.00056)
+* [Microservices: The Journey So Far and Challenges Ahead](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8354433)
+* [Data Management in Microservices: State of the Practice,Challenges, and Research Directions](https://arxiv.org/pdf/2103.00170.pdf)
